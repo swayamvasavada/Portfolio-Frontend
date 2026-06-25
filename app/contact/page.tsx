@@ -101,8 +101,8 @@ export default function ContactPage() {
               </div>
               <div>
                 <p className="text-sm font-semibold text-slate-500 mb-1">Email</p>
-                <a href="mailto:swayam.vasavada1505@gmail.com" className="text-lg font-medium text-slate-200 hover:text-cyan-400 transition-colors">
-                  swayam.vasavada1505@gmail.com
+                <a href="mailto:hello@swayamvasavada.com" className="text-lg font-medium text-slate-200 hover:text-cyan-400 transition-colors">
+                  hello@swayamvasavada.com
                 </a>
               </div>
             </div>
