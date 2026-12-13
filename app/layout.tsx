@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/Swayam Photo.jpg',
+        url: '/og-image.png',
         width: 1326,
         height: 1200,
         alt: 'Swayam Vasavada, full-stack developer',
