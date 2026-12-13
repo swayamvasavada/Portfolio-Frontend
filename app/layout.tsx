@@ -21,6 +21,14 @@ export const metadata: Metadata = {
     siteName: 'Developer Portfolio',
     locale: 'en_US',
     type: 'website',
+    images: [
+      {
+        url: '/Swayam Photo.jpg',
+        width: 1326,
+        height: 1200,
+        alt: 'Swayam Vasavada, full-stack developer',
+      },
+    ],
   },
 };
 
